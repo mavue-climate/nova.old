@@ -1,0 +1,19 @@
+{
+  "name": "nova-assistant",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^24.10.1"
+  },
+  "scripts": {
+    "build:new":"bun build src/server.ts --target=bun --outdir dist"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0"
+  }
+}

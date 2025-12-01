@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment files (contain secrets!)
+.env
+.env.local
+.env.*.local
+
+# Convex generated files
+convex/_generated/
+
+# Build output
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+test_snapshot.jpg
+*.test.jpg
+
+# Logs
+*.log
+npm-debug.log*

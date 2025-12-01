@@ -1,0 +1,32 @@
+{
+  "name": "synthetic-brain",
+  "version": "1.0.0",
+  "description": "The Mind - LiveKit Agent with Convex Memory",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/agent.ts",
+    "start": "node dist/agent.js",
+    "build": "tsc",
+    "agent": "npx lk dev src/agent.ts",
+    "convex:dev": "npx convex dev",
+    "convex:deploy": "npx convex deploy"
+  },
+  "dependencies": {
+    "@livekit/agents": "^1.0.22",
+    "@livekit/agents-plugin-openai": "^1.0.22",
+    "convex": "^1.29.3",
+    "dotenv": "^17.2.3",
+    "openai": "^6.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "@types/bun": "latest"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "module": "index.ts",
+  "private": true
+}

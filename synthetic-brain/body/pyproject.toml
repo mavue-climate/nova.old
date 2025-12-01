@@ -1,0 +1,18 @@
+[project]
+name = "body"
+version = "0.1.0"
+description = "Streams audio + video to LiveKit Brain"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "livekit>=1.0.19",
+    "numpy>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "pyaudio>=0.2.14",
+    "livekit-agents>=1.3.5",
+    "sounddevice>=0.5.3",
+]
+
+[project.optional-dependencies]
+# OpenCV only needed on Mac/PC (not on Raspberry Pi)
+desktop = ["opencv-python>=4.8.0"]
